@@ -1,0 +1,3 @@
+The attachment report displays additional information about file attachments held on annotation or email attachment records.
+This gives the system administrator visibility of the amount of storage used by attachments and helps to identify inordinately large or exceptionally numerous attachments of little value, for example a graphic in an email signature.  
+With cloud based deployments charging by the gigabyte, it can become costly if attachment storage is not monitored. 
