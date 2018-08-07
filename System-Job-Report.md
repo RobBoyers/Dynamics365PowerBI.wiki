@@ -1,0 +1,1 @@
+The system job report presents detailed information on the status, time taken to execute, and error information for system job records. Organisation insights does show a high level overview of system job throughput but as an administrator it is important to look for problematic system jobs and address the root cause of failure. 
